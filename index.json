@@ -4,56 +4,56 @@
   "iso": "MN",
   "name": "Mongolia"
  },
- "at": "2026-12-09T20:01:55Z",
+ "at": "2026-12-23T02:49:22Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 58185,
+ "count": 58217,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 11857,
-   "bytes": 899759,
+   "count": 11858,
+   "bytes": 899778,
    "south": 41.5507,
    "north": 46.3519
   },
   {
    "file": "places/part-0002.json",
    "count": 11350,
-   "bytes": 899842,
+   "bytes": 899774,
    "south": 46.3518,
    "north": 47.86
   },
   {
    "file": "places/part-0003.json",
-   "count": 9337,
-   "bytes": 899737,
+   "count": 9344,
+   "bytes": 899754,
    "south": 47.8599,
    "north": 47.9186
   },
   {
    "file": "places/part-0004.json",
-   "count": 8844,
-   "bytes": 899757,
+   "count": 8833,
+   "bytes": 899758,
    "south": 47.9185,
-   "north": 47.9973
+   "north": 47.9968
   },
   {
    "file": "places/part-0005.json",
-   "count": 10217,
-   "bytes": 899762,
-   "south": 47.9972,
-   "north": 49.48
+   "count": 10232,
+   "bytes": 899805,
+   "south": 47.9968,
+   "north": 49.4793
   },
   {
    "file": "places/part-0006.json",
-   "count": 6580,
-   "bytes": 540696,
-   "south": 49.4799,
+   "count": 6600,
+   "bytes": 543040,
+   "south": 49.4792,
    "north": 52.1048
   }
  ],
- "bytes": 5039553,
+ "bytes": 5041909,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -64,15 +64,24 @@
    {
     "file": "cities/part-0001.json",
     "count": 1050,
-    "bytes": 134578,
+    "bytes": 134580,
     "south": 41.9326,
     "north": 51.5517
    }
   ],
-  "bytes": 134578
+  "bytes": 134580
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T02:49:22Z",
+  "count": 1593,
+  "routes": 81,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-mn",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 9004
+ "cells": 8756
 }
